@@ -1,0 +1,255 @@
+<div class="container-fluid py-5 bg-light">
+    <div class="row justify-content-center">
+        <div class="col-lg-10">
+            <div class="text-center mb-5">
+                <h1 class="display-4 fw-bold text-dark mb-3">
+                    <i class="fas fa-envelope text-primary me-3"></i>Kontakt
+                </h1>
+                <p class="lead text-muted">Spojte se s námi a začněte svou fitness cestu</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container py-5">
+    <div class="row">
+        <!-- Kontaktní formulář -->
+        <div class="col-lg-8 mb-5">
+            <div class="card shadow-sm border-0">
+                <div class="card-header bg-primary text-white text-center py-4">
+                    <i class="fas fa-paper-plane fs-2 mb-3"></i>
+                    <h3 class="mb-0">Napište nám</h3>
+                    <p class="mb-0 opacity-75">Rádi odpovíme na všechny vaše dotazy</p>
+                </div>
+                <div class="card-body p-5">
+                    <form method="post" id="contactForm">
+                        <div class="row mb-4">
+                            <div class="col-md-6">
+                                <label for="name" class="form-label fw-semibold">
+                                    <i class="fas fa-user text-primary me-2"></i>Jméno a příjmení *
+                                </label>
+                                <input type="text" class="form-control form-control-lg" id="name"
+                                       name="name" placeholder="Vaše celé jméno" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label fw-semibold">
+                                    <i class="fas fa-envelope text-primary me-2"></i>Email *
+                                </label>
+                                <input type="email" class="form-control form-control-lg" id="email"
+                                       name="email" placeholder="vas@email.cz" required>
+                            </div>
+                        </div>
+
+                        <div class="row mb-4">
+                            <div class="col-md-6">
+                                <label for="phone" class="form-label fw-semibold">
+                                    <i class="fas fa-phone text-primary me-2"></i>Telefon
+                                </label>
+                                <input type="tel" class="form-control form-control-lg" id="phone"
+                                       name="phone" placeholder="+420 xxx xxx xxx">
+                            </div>
+                            <div class="col-md-6">
+                                <label for="service" class="form-label fw-semibold">
+                                    <i class="fas fa-dumbbell text-primary me-2"></i>Typ služby
+                                </label>
+                                <select class="form-select form-select-lg" id="service" name="service">
+                                    <option value="">Vyberte službu</option>
+                                    <option value="personal_training">Osobní trénink</option>
+                                    <option value="group_training">Skupinové tréninky</option>
+                                    <option value="nutrition">Nutriční poradenství</option>
+                                    <option value="rehabilitation">Rehabilitační cvičení</option>
+                                    <option value="online">Online služby</option>
+                                    <option value="other">Jiné</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="subject" class="form-label fw-semibold">
+                                <i class="fas fa-tag text-primary me-2"></i>Předmět *
+                            </label>
+                            <input type="text" class="form-control form-control-lg" id="subject"
+                                   name="subject" placeholder="O čem chcete psát?" required>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="message" class="form-label fw-semibold">
+                                <i class="fas fa-comment text-primary me-2"></i>Zpráva *
+                            </label>
+                            <textarea class="form-control" id="message" name="message" rows="6"
+                                      placeholder="Popište nám své cíle, zkušenosti nebo se zeptejte na cokoliv..." required></textarea>
+                            <div class="form-text">
+                                <i class="fas fa-info-circle me-1"></i>
+                                Čím podrobnější informace nám poskytnete, tím lépe vám budeme moci pomoct.
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="privacy" name="privacy" required>
+                                <label class="form-check-label" for="privacy">
+                                    Souhlasím se zpracováním osobních údajů podle
+                                    <a href="/privacy" class="text-decoration-none">zásad ochrany soukromí</a> *
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="fas fa-paper-plane me-2"></i>Odeslat zprávu
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Kontaktní informace -->
+        <div class="col-lg-4">
+            <div class="row">
+                <!-- Kontaktní údaje -->
+                <div class="col-12 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h4 class="fw-bold mb-4">
+                                <i class="fas fa-info-circle text-primary me-2"></i>Kontaktní údaje
+                            </h4>
+
+                            <div class="mb-4">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-phone text-success me-3 fs-5"></i>
+                                    <div>
+                                        <strong>Telefon</strong><br>
+                                        <a href="tel:+420123456789" class="text-decoration-none">+420 123 456 789</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-envelope text-info me-3 fs-5"></i>
+                                    <div>
+                                        <strong>Email</strong><br>
+                                        <a href="mailto:info@mmcoaching.cz" class="text-decoration-none">info@mmcoaching.cz</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <div class="d-flex align-items-start mb-2">
+                                    <i class="fas fa-map-marker-alt text-danger me-3 fs-5 mt-1"></i>
+                                    <div>
+                                        <strong>Adresa</strong><br>
+                                        <span class="text-muted">
+                                            Fitness Studio MM<br>
+                                            Hlavní 123<br>
+                                            110 00 Praha 1
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mb-0">
+                                <div class="d-flex align-items-center mb-2">
+                                    <i class="fas fa-globe text-primary me-3 fs-5"></i>
+                                    <div>
+                                        <strong>Web</strong><br>
+                                        <a href="https://mmcoaching.cz" class="text-decoration-none">www.mmcoaching.cz</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Otevírací doba -->
+                <div class="col-12 mb-4">
+                    <div class="card border-0 shadow-sm h-100">
+                        <div class="card-body p-4">
+                            <h4 class="fw-bold mb-4">
+                                <i class="fas fa-clock text-primary me-2"></i>Otevírací doba
+                            </h4>
+
+                            <div class="row">
+                                <div class="col-6">
+                                    <strong>Pondělí - Pátek</strong>
+                                </div>
+                                <div class="col-6 text-end">
+                                    6:00 - 22:00
+                                </div>
+                            </div>
+                            <hr class="my-2">
+
+                            <div class="row">
+                                <div class="col-6">
+                                    <strong>Sobota</strong>
+                                </div>
+                                <div class="col-6 text-end">
+                                    8:00 - 20:00
+                                </div>
+                            </div>
+                            <hr class="my-2">
+
+                            <div class="row">
+                                <div class="col-6">
+                                    <strong>Neděle</strong>
+                                </div>
+                                <div class="col-6 text-end">
+                                    9:00 - 18:00
+                                </div>
+                            </div>
+
+                            <div class="alert alert-info mt-3 mb-0">
+                                <i class="fas fa-info-circle me-2"></i>
+                                <small>Individuální tréninky možné i mimo otevírací dobu po domluvě.</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sociální sítě -->
+                <div class="col-12 mb-4">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-4 text-center">
+                            <h5 class="fw-bold mb-3">
+                                <i class="fas fa-thumbs-up text-primary me-2"></i>Sledujte nás
+                            </h5>
+                            <div class="d-flex justify-content-center gap-3">
+                                <a href="https://facebook.com/mmcoaching" class="btn btn-outline-primary btn-lg" target="_blank">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="https://instagram.com/mmcoaching" class="btn btn-outline-primary btn-lg" target="_blank">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://youtube.com/mmcoaching" class="btn btn-outline-primary btn-lg" target="_blank">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mapa (placeholder) -->
+    <div class="row mt-5">
+        <div class="col-12">
+            <div class="card border-0 shadow-sm">
+                <div class="card-header bg-light text-center py-3">
+                    <h4 class="fw-bold mb-0">
+                        <i class="fas fa-map text-primary me-2"></i>Kde nás najdete
+                    </h4>
+                </div>
+                <div class="card-body p-0">
+                    <div class="bg-light text-center py-5">
+                        <i class="fas fa-map-marked-alt text-primary fs-1 mb-3"></i>
+                        <h5 class="fw-bold">Interaktivní mapa</h5>
+                        <p class="text-muted">Zde bude umístěna mapa s naší polohou</p>
+                        <small class="text-muted">Fitness Studio MM, Hlavní 123, 110 00 Praha 1</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

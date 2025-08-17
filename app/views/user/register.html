@@ -1,0 +1,74 @@
+<div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5">
+        <div class="card shadow-sm border-0">
+            <div class="card-header bg-primary text-white text-center py-4">
+                <i class="fas fa-user-plus fs-2 mb-3"></i>
+                <h3 class="mb-0">Registrace</h3>
+                <p class="mb-0 opacity-75">Vytvořte si nový účet</p>
+            </div>
+            <div class="card-body p-5">
+                <form method="post">
+                    <div class="mb-4">
+                        <label for="email" class="form-label fw-semibold">
+                            <i class="fas fa-envelope text-primary me-2"></i>Email
+                        </label>
+                        <input type="email" class="form-control form-control-lg" id="email"
+                               name="email" placeholder="zadejte@email.cz" required>
+                    </div>
+
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <label for="jmeno" class="form-label fw-semibold">
+                                <i class="fas fa-user text-primary me-2"></i>Jméno
+                            </label>
+                            <input type="text" class="form-control form-control-lg" id="jmeno"
+                                   name="jmeno" placeholder="Vaše jméno" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="prijmeni" class="form-label fw-semibold">
+                                <i class="fas fa-user text-primary me-2"></i>Příjmení
+                            </label>
+                            <input type="text" class="form-control form-control-lg" id="prijmeni"
+                                   name="prijmeni" placeholder="Vaše příjmení" required>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="password" class="form-label fw-semibold">
+                            <i class="fas fa-lock text-primary me-2"></i>Heslo
+                        </label>
+                        <input type="password" class="form-control form-control-lg" id="password"
+                               name="password" placeholder="Zadejte heslo" required>
+                        <div class="form-text">
+                            <i class="fas fa-info-circle me-1"></i>
+                            Heslo musí mít minimálně 6 znaků
+                        </div>
+                    </div>
+
+                    <div class="d-grid mb-4">
+                        <button type="submit" class="btn btn-primary btn-lg">
+                            <i class="fas fa-user-plus me-2"></i>Registrovat se
+                        </button>
+                    </div>
+
+                    <div class="text-center">
+                        <p class="text-muted mb-0">
+                            Už máte účet?
+                            <a href="/login" class="text-decoration-none">
+                                <i class="fas fa-sign-in-alt me-1"></i>Přihlaste se
+                            </a>
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="text-center mt-4">
+            <small class="text-muted">
+                Registrací souhlasíte s našimi
+                <a href="/terms" class="text-decoration-none">obchodními podmínkami</a>
+                a <a href="/privacy" class="text-decoration-none">zásadami ochrany soukromí</a>.
+            </small>
+        </div>
+    </div>
+</div>
